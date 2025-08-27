@@ -1,0 +1,36 @@
+ALGORITHM JIHEN
+VAR
+    c:CHAR ;
+    d:CHAR
+    l:integer:=0 ;
+    m:integer:=1;
+    k:integer:=0;
+BEGIN
+REPEAT
+    Write(" ecrivrez une lettre ");
+    d:=c;
+
+    Read (c);
+    IF (c<> ' ') AND (c<>'.') THEN
+        l:=l+1
+    ELSE IF (c=' ') AND (l<>0) THEN
+    m:=m+1;
+    END IF
+
+    IF (c='e') OR (c='a') OR (c='u') OR (c='i') OR (c='o') THEN
+        k:=k+1
+
+
+UNTIL (c='.')
+    IF ( d=' ') THEN
+        m:=m-1;
+    END_IF
+
+
+
+
+Write("la longeur est",l)
+write("le nombre mot est" ,m)
+write("nombre de voyelle est" ,k)
+
+END
